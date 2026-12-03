@@ -39,6 +39,7 @@
       "startDate": "07/23",
       "endDateKey": "work.rare.end-date",
       "highlights": [
+        "work.rare.highlights.gameplay-work",
         "work.rare.highlights.engine-work",
         "work.rare.highlights.engine-upgrade-work",
         "work.rare.highlights.tech-rep-work",

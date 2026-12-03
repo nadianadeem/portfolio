@@ -12,12 +12,12 @@
       "hello": "Hey!",
       "craft": "I'm a <pixelPerfect>Systems engineer</pixelPerfect>, trying to make games feel, <pixelPerfect>fast, fluid and alive</pixelPerfect> to make unforgettable experiences.",
       "learn": "As a young developer, I love to learn and keep improving, driven by curiosity. Getting better one system at a time!",
-      "life": "Outside of my job I am a big petrolhead so I am eithering going to watch races or I'm driving to somewhere to look at cars! Current car: BMW Z4 (G29)",
+      "life": "Outside of my job I am a big petrolhead so I am eithering going to watch races or I'm driving to somewhere to look at cars! Current car: BMW 2 Series Convertible (F22)",
       "life-extended": "<pixelPerfect>No surprise here....</pixelPerfect> I love playing video games! \n Current Favourites: Forza Horizon, Black Ops 6/7 and Slay the Spire."
     }
   },
   "resume-description": {
-    "headline": "Systems Engineer <company>@Rare</company>",
+    "headline": "Systems Engineer 2 <company>@Rare</company>",
     "location": "West Midlands, UK",
     "email": "nadianadeem365@gmail.com",
     "linkedin": "linkedin.com/in/nadianadeem",
@@ -82,7 +82,8 @@
           "ui-tech-rep-work": "Technical Representative for the UI team to help guide best practices for UI systems and aid in performance and memory approval for features as well as creating features/tooling to improve feature signoff processes and workflow issues.",
           "support-work": "Created tooling to help wider teams adhere to memory budgets, improve UI workflow and capability alongside game side system functionality, and generate clarity on game performance through telemetry systems.",
           "compliance-work": "Enforced ruling on coding standards and conformance for future engine version upgrades as well as compliance regulations to aid in new platform releases.",
-          "charity-work": "Captain of Rare Women's football team and also help coordinate events with the charity SpecialEffect."
+          "charity-work": "Captain of Rare Women's football team and also help coordinate events with the charity SpecialEffect.",
+          "gameplay-work": "6 month secondment to the Gameplay team to release Season 8. My main focus was tracking ship damage and faction setup. More recently I have been working on the Sea of Thieves gameplay team since May, prototyping features and delivering gameplay features in relation to Custom Seas."
         }
       },
       "bcu-supervisor-2": {
