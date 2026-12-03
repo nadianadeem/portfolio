@@ -8,11 +8,11 @@
     "phone": "",
     "url": "https://www.nadianadeem.com/",
     "location": {
-      "address": "1 Shelton Drive",
-      "postalCode": "WS4 1BN",
-      "city": "Walsall",
+      "address": "Leamington Spa",
+      "postalCode": "CV33",
+      "city": "Leamington Spa",
       "countryCode": "GB",
-      "region": "West Midlands"
+      "region": "Warwickshire"
     },
     "socialMedia": {
       "linkedIn": {
@@ -20,6 +20,9 @@
       },
       "github": {
         "url": "https://github.com/nadianadeem"
+      },
+      "itch.io": {
+        "url": "https://nadianadeem.itch.io/"
       }
     }
   },
