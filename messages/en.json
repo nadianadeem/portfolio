@@ -17,11 +17,12 @@
     }
   },
   "resume-description": {
-    "headline": "Systems Engineer 2 <company>@Rare</company>",
-    "location": "West Midlands, UK",
+    "headline": " Systems Engineer 2 <company>@Rare</company>",
+    "location": "Warwickshire, UK",
     "email": "nadianadeem365@gmail.com",
     "linkedin": "linkedin.com/in/nadianadeem",
-    "github": "github.com/nadianadeem"
+    "github": "github.com/nadianadeem",
+    "itchio": "nadianadeem.itch.io"
   },
   "mode-toggle": {
     "sr-label": "Toggle theme",
